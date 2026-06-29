@@ -46,13 +46,13 @@ The project demonstrates an end-to-end Machine Learning workflow, including data
 ```
 sentiment-analysis-system/
 │
-├── backend/
+├── review_backend/
 │   ├── backend/
 │   ├── reviews/
 │   ├── manage.py
 │   ├── requirements.txt
 │
-├── frontend/
+├── review-rating-frontend/
 │   ├── src/
 │   ├── public/
 │   ├── package.json
@@ -92,7 +92,7 @@ I add models in outside file but bit alo in revies/DL_model
 
 ```bash
 git clone <repository-url>
-cd AutomatedReviewRatingSystem
+cd sentiment-analysis-system
 ```
 
 ---
@@ -135,12 +135,7 @@ Start Backend
 
 ```bash
 python manage.py runserver
-```
 
-Backend URL
-
-```
-http://127.0.0.1:8000/
 ```
 
 ---
@@ -150,7 +145,7 @@ http://127.0.0.1:8000/
 Navigate to frontend
 
 ```bash
-cd frontend
+cd review-rating-frontend
 ```
 
 Install Packages
@@ -165,13 +160,7 @@ Start React
 npm start
 ```
 
-Frontend URL
 
-```
-http://localhost:3000/
-```
-
----
 
 ## Required Python Packages
 
